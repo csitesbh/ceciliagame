@@ -1,0 +1,27 @@
+CECÍLIA E A VILA VAGA-LUME
+
+COMO COLOCAR NO AR (GitHub Pages)
+1. Crie um repositório no GitHub e suba tudo o que está nesta pasta, com as subpastas img, js e sons.
+   O arquivo index.html tem que ficar na raiz, não dentro de outra pasta.
+2. No repositório: Settings > Pages > Branch: main > Save.
+3. Abra o endereço no celular dela, em pé ou deitado, e aperte a seta verde.
+4. No Chrome do Android: menu de três pontinhos > Adicionar à tela inicial.
+   Depois da primeira vez aberto, o jogo funciona sem internet.
+
+ATENÇÃO: página do GitHub Pages é pública. Quem tiver o endereço vê o jogo, o nome e o desenho dela.
+O nome pode ser trocado no modo do papai ou no arquivo js/config.js.
+
+MODO DO PAPAI
+Segure a estrelinha roxa do menu (canto de cima) por 3 segundos.
+Lá dá para gravar a sua voz no lugar da voz do aparelho, mudar o tempo de jogo, os volumes,
+pular de fase, arrumar a casa, ver o que ela fez e copiar o progresso para outro celular.
+As gravações ficam só no celular em que foram feitas.
+
+PARA USAR ARQUIVOS DE VOZ PRONTOS
+Coloque os arquivos na pasta sons com o nome da fala (exemplo: prefeito_chegada.mp3)
+e escreva o nome deles na lista vozesGravadas do arquivo js/config.js.
+
+O QUE FICA GUARDADO
+Só no próprio celular. O jogo não tem anúncio, compra, conversa com estranhos nem envio de dados.
+
+A letra usada é a Fredoka, de uso livre (licença SIL OFL 1.1).
